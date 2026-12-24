@@ -28,7 +28,17 @@ The application ID is `io.github.sull1se.todo`. This edition installs separately
 
 Allow notifications for local reminders. Exact alarm access affects delivery timing. The app excludes network permissions and disables Android cloud backup. Keep a separate copy of your JSON export.
 
-APK packaging is planned for GitHub Actions after repository setup. This source tree includes no release signing keys or prebuilt APK.
+### Signed APK
+
+Open [Android APK runs](https://github.com/Sull1se/todo-open/actions/workflows/android.yml), select a successful run and download the **todo-open-release** artifact. Extract the ZIP to get the APK, its SHA-256 checksum and the signing certificate report. GitHub retains the artifact for 30 days. The intermediate `unsigned-input` artifact is only for the signing job.
+
+To verify the APK with Android SDK Build Tools, run `apksigner verify --print-certs todo-open-release.apk`. The signing certificate SHA-256 fingerprint for this project is
+
+```text
+4fe6134ee3af5859df26aec027facec90e336ce3b194fcdbdae50137601bc18f
+```
+
+Maintainers start [the workflow](.github/workflows/android.yml) manually on `main`. The build job checks the packaged fonts, notices, application ID and permissions. A separate job signs the APK using the `android-release` environment. Forks need their own signing key, certificate fingerprint and environment secrets. Use a base64-encoded, single-key PKCS#12 file for `ANDROID_KEYSTORE_BASE64` and its password for `ANDROID_KEYSTORE_PASSWORD`. Keep a secure backup outside Git.
 
 ## Fonts and packaging
 

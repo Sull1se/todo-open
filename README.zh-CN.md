@@ -28,7 +28,17 @@ python -m http.server 8000 --bind 127.0.0.1 --directory web
 
 本机提醒需要通知权限，精确定时权限会影响提醒的准时性。应用排除了网络权限，并关闭了 Android 云备份。请另行保存导出的 JSON 文件。
 
-计划在远端仓库就绪后通过 GitHub Actions 打包。当前源码目录不含发布签名密钥或已构建的 APK。
+### 已签名 APK
+
+进入 [Android APK 构建记录](https://github.com/Sull1se/todo-open/actions/workflows/android.yml)，选择一次成功的运行，下载 **todo-open-release**。解压后可获得 APK、SHA-256 校验文件和签名证书报告。产物在 GitHub 保留 30 天。`unsigned-input` 是签名任务使用的中间文件。
+
+使用 Android SDK Build Tools 执行 `apksigner verify --print-certs todo-open-release.apk` 可验证签名。本项目签名证书的 SHA-256 指纹为
+
+```text
+4fe6134ee3af5859df26aec027facec90e336ce3b194fcdbdae50137601bc18f
+```
+
+维护者在 `main` 分支手动触发[构建流程](.github/workflows/android.yml)。构建任务检查 APK 中的字体、许可、包名和权限，独立的签名任务使用 `android-release` 环境。派生仓库需要使用自己的签名密钥，更新证书指纹并配置环境密钥。`ANDROID_KEYSTORE_BASE64` 保存只含一把私钥的 PKCS#12 文件的 Base64 编码，`ANDROID_KEYSTORE_PASSWORD` 保存其口令。请在 Git 仓库之外安全备份。
 
 ## 字体与打包检查
 
