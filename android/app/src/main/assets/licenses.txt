@@ -76,7 +76,11 @@ VectorDrawables and adapted the filled and outlined flag paths for Compose.
 Android libraries (Apache License 2.0)
 AndroidX by the Android Open Source Project, including Activity, Compose,
 Core, DataStore, Lifecycle, Material 3, Navigation and Room
-Kotlin and kotlinx.coroutines by JetBrains and contributors
+Kotlin, kotlinx.coroutines, kotlinx.serialization, atomicfu, Annotations
+and Compose Multiplatform by JetBrains and contributors
+Guava ListenableFuture by Google
+Okio by Square and contributors
+JSpecify by the JSpecify contributors
 Reorderable by Calvin-LL and contributors
 https://github.com/Calvin-LL/Reorderable
 

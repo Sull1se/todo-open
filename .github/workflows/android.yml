@@ -80,10 +80,13 @@ jobs:
             --ks "$store" --ks-type PKCS12 --ks-pass env:STORE_PASSWORD \
             --key-pass env:STORE_PASSWORD --out todo-open-release.apk app-release-unsigned.apk
       - name: Verify signature and publish checksum
+        shell: bash
         run: |
           signer="$ANDROID_HOME/build-tools/$BUILD_TOOLS/apksigner"
           "$signer" verify --verbose --print-certs todo-open-release.apk | tee certificate.txt
-          grep -Fx 'Signer #1 certificate SHA-256 digest: 4fe6134ee3af5859df26aec027facec90e336ce3b194fcdbdae50137601bc18f' certificate.txt
+          grep -Fx 'Number of signers: 1' certificate.txt
+          fingerprint=$(awk '/certificate SHA-256 digest:/ {print $NF}' certificate.txt | sort -u)
+          test "$fingerprint" = '4fe6134ee3af5859df26aec027facec90e336ce3b194fcdbdae50137601bc18f'
           sha256sum todo-open-release.apk | tee todo-open-release.apk.sha256 >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
