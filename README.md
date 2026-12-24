@@ -2,6 +2,8 @@
 
 # Todo
 
+**Android v3.9.2** · [Download signed APK](https://github.com/Sull1se/todo-open/releases/download/v3.9.2/todo-open-release.apk) · [SHA-256 checksum](https://github.com/Sull1se/todo-open/releases/download/v3.9.2/todo-open-release.apk.sha256) · [Release notes](https://github.com/Sull1se/todo-open/releases/tag/v3.9.2)
+
 Todo is a local task manager for Android and the web. Organize tasks into lists, flag important items, change their order and set reminders. Each client keeps its own data. Both default clients run without an account and use system fonts. They do not sync with one another.
 
 ## Open the web app
@@ -30,7 +32,7 @@ Allow notifications for local reminders. Exact alarm access affects delivery tim
 
 ### Signed APK
 
-Open [Android APK runs](https://github.com/Sull1se/todo-open/actions/workflows/android.yml), select a successful run and download the **todo-open-release** artifact. Extract the ZIP to get the APK, its SHA-256 checksum and the signing certificate report. GitHub retains the artifact for 30 days. The intermediate `unsigned-input` artifact is only for the signing job.
+Download the APK and its matching checksum from the same [GitHub Release](https://github.com/Sull1se/todo-open/releases/latest). Save both files in one directory and run `sha256sum -c todo-open-release.apk.sha256`. On Windows, compare `(Get-FileHash .\todo-open-release.apk -Algorithm SHA256).Hash` with the first value in the checksum file.
 
 To verify the APK with Android SDK Build Tools, run `apksigner verify --print-certs todo-open-release.apk`. The signing certificate SHA-256 fingerprint for this project is
 
@@ -38,7 +40,11 @@ To verify the APK with Android SDK Build Tools, run `apksigner verify --print-ce
 4fe6134ee3af5859df26aec027facec90e336ce3b194fcdbdae50137601bc18f
 ```
 
-Maintainers start [the workflow](.github/workflows/android.yml) manually on `main`. The build job checks the packaged fonts, notices, application ID and permissions. A separate job signs the APK using the `android-release` environment. Forks need their own signing key, certificate fingerprint and environment secrets. Use a base64-encoded, single-key PKCS#12 file for `ANDROID_KEYSTORE_BASE64` and its password for `ANDROID_KEYSTORE_PASSWORD`. Keep a secure backup outside Git.
+### Maintaining releases
+
+1. Update `versionName` and increment `versionCode` in [the app configuration](android/app/build.gradle.kts). Run [Android APK](https://github.com/Sull1se/todo-open/actions/workflows/android.yml) manually on `main`. The build checks packaged fonts, notices, application ID and permissions.
+2. The separate signing job uses the `android-release` environment, restricted to `main`. Keep the same key for updates. Store a base64-encoded, single-key PKCS#12 file in `ANDROID_KEYSTORE_BASE64` and its password in `ANDROID_KEYSTORE_PASSWORD`. Keep a recoverable backup outside Git. Forks need their own key and must update the certificate fingerprint in [the workflow](.github/workflows/android.yml) and both READMEs.
+3. Download the signed `todo-open-release` artifact within 30 days. Verify the checksum and certificate above. Tag the exact build commit as `v<versionName>`, attach the APK and its `.sha256` file to the release, then update the download links in both READMEs.
 
 ## Fonts and packaging
 

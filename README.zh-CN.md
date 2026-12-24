@@ -2,6 +2,8 @@
 
 # Todo
 
+**Android v3.9.2** · [下载已签名 APK](https://github.com/Sull1se/todo-open/releases/download/v3.9.2/todo-open-release.apk) · [SHA-256 校验文件](https://github.com/Sull1se/todo-open/releases/download/v3.9.2/todo-open-release.apk.sha256) · [版本说明](https://github.com/Sull1se/todo-open/releases/tag/v3.9.2)
+
 Todo 是一款在 Android 和浏览器上使用的本地待办应用。你可以按清单整理待办、插旗、拖动排序和设置提醒。默认的两个客户端都使用系统字体，各自保存数据，无需账号，不会自动跨设备同步。
 
 ## 打开网页版
@@ -30,7 +32,7 @@ python -m http.server 8000 --bind 127.0.0.1 --directory web
 
 ### 已签名 APK
 
-进入 [Android APK 构建记录](https://github.com/Sull1se/todo-open/actions/workflows/android.yml)，选择一次成功的运行，下载 **todo-open-release**。解压后可获得 APK、SHA-256 校验文件和签名证书报告。产物在 GitHub 保留 30 天。`unsigned-input` 是签名任务使用的中间文件。
+从同一条 [GitHub Release](https://github.com/Sull1se/todo-open/releases/latest) 下载 APK 和对应的校验文件，保存在同一目录，执行 `sha256sum -c todo-open-release.apk.sha256`。在 Windows PowerShell 中，可将 `(Get-FileHash .\todo-open-release.apk -Algorithm SHA256).Hash` 的结果与校验文件中的第一列进行比对。
 
 使用 Android SDK Build Tools 执行 `apksigner verify --print-certs todo-open-release.apk` 可验证签名。本项目签名证书的 SHA-256 指纹为
 
@@ -38,7 +40,11 @@ python -m http.server 8000 --bind 127.0.0.1 --directory web
 4fe6134ee3af5859df26aec027facec90e336ce3b194fcdbdae50137601bc18f
 ```
 
-维护者在 `main` 分支手动触发[构建流程](.github/workflows/android.yml)。构建任务检查 APK 中的字体、许可、包名和权限，独立的签名任务使用 `android-release` 环境。派生仓库需要使用自己的签名密钥，更新证书指纹并配置环境密钥。`ANDROID_KEYSTORE_BASE64` 保存只含一把私钥的 PKCS#12 文件的 Base64 编码，`ANDROID_KEYSTORE_PASSWORD` 保存其口令。请在 Git 仓库之外安全备份。
+### 维护与发布
+
+1. 在[应用配置](android/app/build.gradle.kts)中更新 `versionName` 并递增 `versionCode`，从 `main` 手动触发 [Android APK](https://github.com/Sull1se/todo-open/actions/workflows/android.yml)。构建任务会检查 APK 的字体、许可、包名和权限。
+2. 独立签名任务使用仅对 `main` 开放的 `android-release` 环境。后续更新沿用同一把签名密钥。`ANDROID_KEYSTORE_BASE64` 保存只含一把私钥的 PKCS#12 文件的 Base64 编码，`ANDROID_KEYSTORE_PASSWORD` 保存其口令。请在 Git 之外保留可恢复的安全备份。派生仓库应使用自己的密钥，并更新[工作流](.github/workflows/android.yml)和两份 README 里的证书指纹。
+3. 在 30 天内下载已签名的 `todo-open-release` 构建产物，按上文核对文件哈希和签名证书。在实际构建的提交上打 `v<versionName>` 标签，向 Release 上传 APK 和配套的 `.sha256` 文件，再更新两份 README 的下载链接。
 
 ## 字体与打包检查
 
