@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- RemoteViews 昼夜资源，按设计系统与任务状态色映射，由 WidgetViewsTest 核对。 -->
+<resources>
+    <color name="widget_surface_dark">#FF1F1E1D</color>
+    <color name="widget_surface_light">#FFFFFFFF</color>
+    <color name="widget_surface_oled">#FF141413</color>
+    <color name="widget_add_background">#FFB5573A</color>
+    <color name="widget_add_icon">#FFFAF9F5</color>
+    <color name="widget_background">@color/widget_surface_light</color>
+    <color name="widget_text">#FF141413</color>
+    <color name="widget_secondary_text">#FF5E5D59</color>
+    <color name="widget_check_outline">#FF87867F</color>
+    <color name="widget_checked">#FF141413</color>
+    <color name="widget_flag">#FFCC302D</color>
+</resources>

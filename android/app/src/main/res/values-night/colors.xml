@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 系统启动窗口按共享主按钮背景与系统画布映射。 -->
+<resources>
+    <color name="brand_primary">#FFB5573A</color>
+    <color name="window_background">#FF141413</color>
+</resources>

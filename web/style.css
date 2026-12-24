@@ -1,0 +1,126 @@
+#entry {
+  height: 100dvh;
+  overflow: auto;
+  display: grid;
+  place-items: center;
+  background: var(--side);
+  padding: 1rem;
+}
+.brand .logo {
+  width: 2.375rem;
+  height: 2.375rem;
+}
+.row .name {
+  display: block;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.notes {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-weight: 400;
+  margin-top: 0.2rem;
+}
+.change,
+.batch {
+  border-top: 1px solid var(--line);
+  padding: 0.75rem 0;
+}
+.batch {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  font-size: 0.875rem;
+}
+.batch button {
+  font-size: 0.875rem;
+  padding: 0.35rem 0.5rem;
+}
+.drop-target {
+  box-shadow: inset 0 2px var(--accent);
+  background: var(--hover);
+}
+.drop-target.drop-after {
+  box-shadow: inset 0 -2px var(--accent);
+}
+.delivery {
+  display: block;
+  white-space: normal;
+  font-size: 0.775rem;
+  margin-top: 0.25rem;
+  line-height: 1.45;
+  color: var(--muted);
+}
+.service-note {
+  display: block;
+  font-size: 0.8rem;
+  margin-top: 0.5rem;
+  margin-bottom: 1rem;
+}
+.meta [data-next]:empty {
+  display: none;
+}
+.open:not([aria-pressed]) .meta :is([data-next], [data-alarm]):hover {
+  color: var(--link);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.shortcuts {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+.shortcuts button {
+  padding: 0.375rem 0.625rem;
+  font-size: 0.875rem;
+  color: var(--ink);
+}
+.alarm-time {
+  display: grid;
+  gap: 0.75rem;
+}
+.alarm-time input {
+  min-width: 0;
+  padding-inline: 0.5rem;
+}
+@media (min-width: 22.5rem) {
+  .alarm-time {
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  }
+}
+#remote {
+  font-size: 0.875rem;
+  background: var(--side);
+  border-radius: var(--small);
+  padding: 0.5rem;
+}
+dialog .choice,
+.open,
+dialog p,
+#entry p {
+  overflow-wrap: anywhere;
+}
+dialog .choice {
+  white-space: pre-wrap;
+}
+#detail .editor .controls {
+  flex-wrap: wrap;
+}
+@media (max-width: 30rem) {
+  .top .controls {
+    gap: 0;
+  }
+  .top .h {
+    gap: 0.2rem;
+  }
+  .top .total {
+    display: none;
+  }
+}

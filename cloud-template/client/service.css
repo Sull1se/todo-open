@@ -1,0 +1,49 @@
+#entry form {
+  width: min(23rem, 100%);
+  min-width: 0;
+  background: var(--card);
+  padding: clamp(1.25rem, 5vw, 2.25rem);
+  border-radius: var(--d0-radius-lg);
+  border: 1px solid var(--line);
+  display: grid;
+  gap: 1.25rem;
+  overflow-wrap: anywhere;
+}
+#entry label {
+  display: grid;
+  gap: 0.5rem;
+}
+#entry .logo {
+  width: 4.5rem;
+}
+#entry h1 {
+  font-size: 1.7rem;
+}
+#entry p:empty {
+  display: none;
+}
+#entry p:not(.danger) {
+  color: var(--muted);
+}
+.mcp-guide {
+  overflow-wrap: anywhere;
+}
+.mcp-guide summary {
+  cursor: pointer;
+  min-height: 44px;
+  padding-block: 0.625rem;
+}
+.mcp-guide p {
+  color: var(--muted);
+  margin-block: 0.75rem;
+  font-size: 0.9rem;
+}
+#pairCode {
+  display: block;
+  font: 600 1.125rem/1.6 monospace;
+  letter-spacing: 0.04em;
+  text-align: center;
+  padding: 1.2rem 0;
+  background: var(--side);
+  border-radius: var(--round);
+}

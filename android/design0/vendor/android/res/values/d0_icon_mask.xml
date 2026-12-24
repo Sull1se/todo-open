@@ -1,0 +1,6 @@
+<resources>
+    <!-- 此样式只在读取单个矢量图标时用于生成不透明蒙版。最终颜色由宿主 tint 决定。 -->
+    <style name="D0IconMask">
+        <item name="android:colorControlNormal">@android:color/black</item>
+    </style>
+</resources>

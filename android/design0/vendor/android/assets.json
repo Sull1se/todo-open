@@ -1,0 +1,771 @@
+{
+  "iconSource": {
+    "project": "Lucide",
+    "repository": "https://github.com/lucide-icons/lucide",
+    "tag": "1.89.0",
+    "commit": "e284334dbe0a2d4ec1d6656f829b9c86355b9d8a",
+    "npmPackage": "lucide-static",
+    "npmVersion": "1.89.0"
+  },
+  "licenses": [
+    "licenses/lucide-LICENSE.txt"
+  ],
+  "icons": [
+    {
+      "semantic": "action.sort-desc",
+      "kind": "linear",
+      "asset": "arrow-down",
+      "tier": "lg",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_arrow_down_lg.xml",
+      "sha256": "824d042ba65f1233b6f2e589ebc801798bb1c33cd23fe9d46f85e5edb9ffb886"
+    },
+    {
+      "semantic": "action.back",
+      "kind": "linear",
+      "asset": "arrow-left",
+      "tier": "lg",
+      "rtl": "mirror",
+      "path": "android/res/drawable/d0_arrow_left_lg.xml",
+      "sha256": "42f1866b1633bbf6f06d691da94c234b118a25381d5ce71ddbac892cc542426a"
+    },
+    {
+      "semantic": "action.sort-none",
+      "kind": "linear",
+      "asset": "arrow-up-down",
+      "tier": "lg",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_arrow_up_down_lg.xml",
+      "sha256": "8ac75aa2d4ebaed0146d9d0bd8fca28bfaa776613994a19721fc5aaf81cdb1eb"
+    },
+    {
+      "semantic": "action.sort-asc",
+      "kind": "linear",
+      "asset": "arrow-up",
+      "tier": "lg",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_arrow_up_lg.xml",
+      "sha256": "0647cbddaef20ce8034d827298df8679936c3d1558b7e6a973ea2f2a1faaf188"
+    },
+    {
+      "semantic": "nav.bookmarks",
+      "kind": "filled",
+      "asset": "bookmark-filled",
+      "tier": "lg",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_bookmark_filled_lg.xml",
+      "sha256": "e2415f7ecba73142c3176f5119bde6e521409cc30bfc414f91ee220c3c0dd59f"
+    },
+    {
+      "semantic": "nav.bookmarks",
+      "kind": "linear",
+      "asset": "bookmark",
+      "tier": "lg",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_bookmark_lg.xml",
+      "sha256": "10903cc34b4088c22b6f99e5434783230056ff4513063a1f4160342d31275940"
+    },
+    {
+      "semantic": "action.expand",
+      "kind": "linear",
+      "asset": "chevron-down",
+      "tier": "lg",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_chevron_down_lg.xml",
+      "sha256": "fce9fb11a04e2af4dfabdfa45ba3d3fe0f52674c43e26ee805342acb63e6a456"
+    },
+    {
+      "semantic": "action.collapse",
+      "kind": "linear",
+      "asset": "chevron-up",
+      "tier": "lg",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_chevron_up_lg.xml",
+      "sha256": "1a42a5f5c47af70ab28cf887e1a8948195b3087b9a6375315661478e74afe0a7"
+    },
+    {
+      "semantic": "status.success",
+      "kind": "linear",
+      "asset": "circle-check",
+      "tier": "lg",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_circle_check_lg.xml",
+      "sha256": "eb7be7d50d6eca9cb9c52ed31e1a0823e698a73a6c02748413dc3db3e8e2c9ea"
+    },
+    {
+      "semantic": "status.error",
+      "kind": "linear",
+      "asset": "circle-x",
+      "tier": "lg",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_circle_x_lg.xml",
+      "sha256": "6a139f1b9287c72e760f4472a22d79e86f35db809557b6d1ad1a4cec49990b0e"
+    },
+    {
+      "semantic": "action.copy",
+      "kind": "linear",
+      "asset": "copy",
+      "tier": "lg",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_copy_lg.xml",
+      "sha256": "0326595c5ee4511e685cbf3aac45e2298b59b6ef9c2be5d8f004c4d9f6759541"
+    },
+    {
+      "semantic": "action.download",
+      "kind": "linear",
+      "asset": "download",
+      "tier": "lg",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_download_lg.xml",
+      "sha256": "21046b7f2af4fde768cc46e0e47843cbd29028d4002e143a8eb0c4a86ddcd54b"
+    },
+    {
+      "semantic": "action.more",
+      "kind": "linear",
+      "asset": "ellipsis",
+      "tier": "lg",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_ellipsis_lg.xml",
+      "sha256": "a2583be7cba7f6af79b4380362e0e4ccb68343a227d8920576eb7cf5d82adb32"
+    },
+    {
+      "semantic": "toggle.favorite",
+      "kind": "filled",
+      "asset": "heart-filled",
+      "tier": "lg",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_heart_filled_lg.xml",
+      "sha256": "db4fb964d4fad164d0af8525e43b2e9f8a674511b93ece5c1a939c366cef530f"
+    },
+    {
+      "semantic": "toggle.favorite",
+      "kind": "linear",
+      "asset": "heart",
+      "tier": "lg",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_heart_lg.xml",
+      "sha256": "2d2fd5045664a3561873daf75e219811d3cffc89f83bebe60a0439cff972093f"
+    },
+    {
+      "semantic": "nav.home",
+      "kind": "linear",
+      "asset": "house",
+      "tier": "lg",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_house_lg.xml",
+      "sha256": "0392dc5444ea4dae6fbe22c778bd9d61a1d8633dfd67c9139ecd24d121935149"
+    },
+    {
+      "semantic": "status.info",
+      "kind": "linear",
+      "asset": "info",
+      "tier": "lg",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_info_lg.xml",
+      "sha256": "92ca1ef8c4e812c6c4181bf7683ed06e15ac146328c22034c3753dfa2e1d9d32"
+    },
+    {
+      "semantic": "nav.menu",
+      "kind": "linear",
+      "asset": "menu",
+      "tier": "lg",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_menu_lg.xml",
+      "sha256": "543ffd21b32e12caecde5fddaaa7adb4516211f370fecb5358f69d39fc888397"
+    },
+    {
+      "semantic": "action.edit",
+      "kind": "linear",
+      "asset": "pencil",
+      "tier": "lg",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_pencil_lg.xml",
+      "sha256": "ddf48515a771c855e10811e1f0a6194d3bdbfecfcfcc8868fea6753c8aea6ea1"
+    },
+    {
+      "semantic": "action.create",
+      "kind": "linear",
+      "asset": "plus",
+      "tier": "lg",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_plus_lg.xml",
+      "sha256": "9f231192e02a9e8151044abba20ed7c901f26ae42b632a5000a2ed01b358efe2"
+    },
+    {
+      "semantic": "action.refresh",
+      "kind": "linear",
+      "asset": "refresh-cw",
+      "tier": "lg",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_refresh_cw_lg.xml",
+      "sha256": "1330ba19c11724e7b98dc383e7d4666c8e4aa7f1480e0a2ecc3d8906c21d9882"
+    },
+    {
+      "semantic": "action.search",
+      "kind": "linear",
+      "asset": "search",
+      "tier": "lg",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_search_lg.xml",
+      "sha256": "fe7706ae1823488050c935221f9410101d2268d083934b82b8986d0453462053"
+    },
+    {
+      "semantic": "action.settings",
+      "kind": "linear",
+      "asset": "settings",
+      "tier": "lg",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_settings_lg.xml",
+      "sha256": "dea3c4a0c690986da98d8e172b6291fa6afed14c19844dd07cf27fcbf997026c"
+    },
+    {
+      "semantic": "action.share",
+      "kind": "linear",
+      "asset": "share-2",
+      "tier": "lg",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_share_2_lg.xml",
+      "sha256": "aeffea3b98312b4ec2352c31a13c935e981e51b45f081e61f07a41f5a3aac6bd"
+    },
+    {
+      "semantic": "action.delete",
+      "kind": "linear",
+      "asset": "trash",
+      "tier": "lg",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_trash_lg.xml",
+      "sha256": "f6dfc1cb396ca66f8c8c257aa17d7fac6a6ca6afaf124ced8bee67716ba9ff7a"
+    },
+    {
+      "semantic": "status.warning",
+      "kind": "linear",
+      "asset": "triangle-exclamation-point",
+      "tier": "lg",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_triangle_exclamation_point_lg.xml",
+      "sha256": "69f9f19812545e6306cd2700234f99e49a612d2d64ca97d69f987cf1c15942da"
+    },
+    {
+      "semantic": "nav.profile",
+      "kind": "linear",
+      "asset": "user",
+      "tier": "lg",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_user_lg.xml",
+      "sha256": "10e9947e78cf908f4c581850b2045205eb342c326e5300a2f3b826eeb552727e"
+    },
+    {
+      "semantic": "action.close",
+      "kind": "linear",
+      "asset": "x",
+      "tier": "lg",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_x_lg.xml",
+      "sha256": "742715255979f7e2c8ee588dcf92563af216e96f71f2673e4a0bf23bf1abb478"
+    },
+    {
+      "semantic": "action.sort-desc",
+      "kind": "linear",
+      "asset": "arrow-down",
+      "tier": "md",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_arrow_down_md.xml",
+      "sha256": "4014ab8a6a37629ff92a1b9321d5f171233aa27041ac757de038a22e873471c7"
+    },
+    {
+      "semantic": "action.back",
+      "kind": "linear",
+      "asset": "arrow-left",
+      "tier": "md",
+      "rtl": "mirror",
+      "path": "android/res/drawable/d0_arrow_left_md.xml",
+      "sha256": "10e9ef3edcec1022c46609b7ac2884082fe4df9abc4d08af295402a3e1484a2b"
+    },
+    {
+      "semantic": "action.sort-none",
+      "kind": "linear",
+      "asset": "arrow-up-down",
+      "tier": "md",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_arrow_up_down_md.xml",
+      "sha256": "e3d82f958fad77f2da0ec7674cdca8b945a22a20c2dd10b4c09cb3a558dde697"
+    },
+    {
+      "semantic": "action.sort-asc",
+      "kind": "linear",
+      "asset": "arrow-up",
+      "tier": "md",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_arrow_up_md.xml",
+      "sha256": "4abbeb6968b29d0aba3353476ba5d5a3ce848835b0d8ec33492c24a3017e0bad"
+    },
+    {
+      "semantic": "nav.bookmarks",
+      "kind": "filled",
+      "asset": "bookmark-filled",
+      "tier": "md",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_bookmark_filled_md.xml",
+      "sha256": "fb878579ebb1a2b9ae6e6e75f42626c35a41a89ea8cfba5d8070e36fe0a9090e"
+    },
+    {
+      "semantic": "nav.bookmarks",
+      "kind": "linear",
+      "asset": "bookmark",
+      "tier": "md",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_bookmark_md.xml",
+      "sha256": "15f6e9138818c3d66f1b9494f3d3d4c6727bc13ff8f9d23a964a01486c7bb1d6"
+    },
+    {
+      "semantic": "action.expand",
+      "kind": "linear",
+      "asset": "chevron-down",
+      "tier": "md",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_chevron_down_md.xml",
+      "sha256": "0f40c933f703a46cebe0691e2baf3722ad1244343792bec51054e15e67620d9b"
+    },
+    {
+      "semantic": "action.collapse",
+      "kind": "linear",
+      "asset": "chevron-up",
+      "tier": "md",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_chevron_up_md.xml",
+      "sha256": "7fecd25a41f63cac5ce028b0305d51a0cd8e83eeec37903a957806a69f6de065"
+    },
+    {
+      "semantic": "status.success",
+      "kind": "linear",
+      "asset": "circle-check",
+      "tier": "md",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_circle_check_md.xml",
+      "sha256": "a9d13bedb0efd495cf313caaad157ea6ded11c509330da213867db00ee2eedcd"
+    },
+    {
+      "semantic": "status.error",
+      "kind": "linear",
+      "asset": "circle-x",
+      "tier": "md",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_circle_x_md.xml",
+      "sha256": "d3cadca3b8b2c8dc28410be4fc106b6ae7f0f45b3a66c6039eb9476cc65ecf32"
+    },
+    {
+      "semantic": "action.copy",
+      "kind": "linear",
+      "asset": "copy",
+      "tier": "md",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_copy_md.xml",
+      "sha256": "84dda2706983ba7e2b7a8e1127a640cb36749a19dae07195ab53dc2eacdd4f94"
+    },
+    {
+      "semantic": "action.download",
+      "kind": "linear",
+      "asset": "download",
+      "tier": "md",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_download_md.xml",
+      "sha256": "a49cbc61803f5c775c35a378a0f39c48c6274fb503b79228e1c7751d882d9606"
+    },
+    {
+      "semantic": "action.more",
+      "kind": "linear",
+      "asset": "ellipsis",
+      "tier": "md",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_ellipsis_md.xml",
+      "sha256": "e813516ebe0340b2c8998e53dfab6b99094f84d7c12f91a663ca98126204e4cf"
+    },
+    {
+      "semantic": "toggle.favorite",
+      "kind": "filled",
+      "asset": "heart-filled",
+      "tier": "md",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_heart_filled_md.xml",
+      "sha256": "f69469df130b80696cf940eab36b7a800b022fdf1770e190857c5af3d7660d76"
+    },
+    {
+      "semantic": "toggle.favorite",
+      "kind": "linear",
+      "asset": "heart",
+      "tier": "md",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_heart_md.xml",
+      "sha256": "dde36a886da925f59c140fe48d1fb37527c7e6f9959f159c2f878957fb8e4f19"
+    },
+    {
+      "semantic": "nav.home",
+      "kind": "linear",
+      "asset": "house",
+      "tier": "md",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_house_md.xml",
+      "sha256": "10fc849078415504337d4176d615130615d3a20574902a7f39555a8b967e1396"
+    },
+    {
+      "semantic": "status.info",
+      "kind": "linear",
+      "asset": "info",
+      "tier": "md",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_info_md.xml",
+      "sha256": "c69ddebeab04b595259377171a09e0f5259f66ec9693ddbce75172c14e445572"
+    },
+    {
+      "semantic": "nav.menu",
+      "kind": "linear",
+      "asset": "menu",
+      "tier": "md",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_menu_md.xml",
+      "sha256": "ff3e7e75ea6d39102dbb4348bef86adcc30924986d949322814a402999c3fbd7"
+    },
+    {
+      "semantic": "action.edit",
+      "kind": "linear",
+      "asset": "pencil",
+      "tier": "md",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_pencil_md.xml",
+      "sha256": "9b8eb7efa5aaf619bdfcb8d7411b21605ecc61ed9a30c6dc0c1c49bff4523c09"
+    },
+    {
+      "semantic": "action.create",
+      "kind": "linear",
+      "asset": "plus",
+      "tier": "md",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_plus_md.xml",
+      "sha256": "77ac0d17277c11b3ea764ae8bce078da20bf1704d607fcfe8c1c223ded6082e6"
+    },
+    {
+      "semantic": "action.refresh",
+      "kind": "linear",
+      "asset": "refresh-cw",
+      "tier": "md",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_refresh_cw_md.xml",
+      "sha256": "c450cc4c5bbca1d20e7b863883bb56b34e433a2353bff421ba4f7a9885210edb"
+    },
+    {
+      "semantic": "action.search",
+      "kind": "linear",
+      "asset": "search",
+      "tier": "md",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_search_md.xml",
+      "sha256": "a8f8f554253a9c9657f5a26c17e618bfa13a1c6f9b4252a8f259464866479281"
+    },
+    {
+      "semantic": "action.settings",
+      "kind": "linear",
+      "asset": "settings",
+      "tier": "md",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_settings_md.xml",
+      "sha256": "2c0dd6439037e6c4241bc1dd8b68b277ce6055b9ba268478445b3414f1c714aa"
+    },
+    {
+      "semantic": "action.share",
+      "kind": "linear",
+      "asset": "share-2",
+      "tier": "md",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_share_2_md.xml",
+      "sha256": "b4ae43f0cd240dfc11b77013beb08da77abf5148c586e134384e2d5fbb17ff56"
+    },
+    {
+      "semantic": "action.delete",
+      "kind": "linear",
+      "asset": "trash",
+      "tier": "md",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_trash_md.xml",
+      "sha256": "20a2ec17614f6ff9b49338cb9e427983a694dde6b6a8d4b145c0bb9ee9b38aee"
+    },
+    {
+      "semantic": "status.warning",
+      "kind": "linear",
+      "asset": "triangle-exclamation-point",
+      "tier": "md",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_triangle_exclamation_point_md.xml",
+      "sha256": "41a647e073212f0f3ff679c07aa5380528dc69aa65d64ca645cb18bf7976f4af"
+    },
+    {
+      "semantic": "nav.profile",
+      "kind": "linear",
+      "asset": "user",
+      "tier": "md",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_user_md.xml",
+      "sha256": "fe13d72cace65d40c422d0211ddbaa7987e10b0caf7012a483948960f013d223"
+    },
+    {
+      "semantic": "action.close",
+      "kind": "linear",
+      "asset": "x",
+      "tier": "md",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_x_md.xml",
+      "sha256": "2001ef31be08418d0b9b14d1352a2eff52706433417779e2fc29079087cc825d"
+    },
+    {
+      "semantic": "action.sort-desc",
+      "kind": "linear",
+      "asset": "arrow-down",
+      "tier": "sm",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_arrow_down_sm.xml",
+      "sha256": "1df93ab41f5eeecc39f5ad7309d09b8c101464b735419b9b375f5bc53fb45156"
+    },
+    {
+      "semantic": "action.back",
+      "kind": "linear",
+      "asset": "arrow-left",
+      "tier": "sm",
+      "rtl": "mirror",
+      "path": "android/res/drawable/d0_arrow_left_sm.xml",
+      "sha256": "064fa070f1dd3a563d4832fb0227d4dfd10e7b326d56c4f01af194d8ad14e24e"
+    },
+    {
+      "semantic": "action.sort-none",
+      "kind": "linear",
+      "asset": "arrow-up-down",
+      "tier": "sm",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_arrow_up_down_sm.xml",
+      "sha256": "d0584e90156abf83d565098f21a25861f77d515dadc0e8fdfaa11618d84dfc6d"
+    },
+    {
+      "semantic": "action.sort-asc",
+      "kind": "linear",
+      "asset": "arrow-up",
+      "tier": "sm",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_arrow_up_sm.xml",
+      "sha256": "d9a45df9294bc0ad44c009315e30caa6139f9f313d74260a2ad54b5512618e46"
+    },
+    {
+      "semantic": "nav.bookmarks",
+      "kind": "filled",
+      "asset": "bookmark-filled",
+      "tier": "sm",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_bookmark_filled_sm.xml",
+      "sha256": "72fa98b9d82f004294fcbc9eb1e0dca8c9e367fe9aee5e1c5fa0e7495d6ef496"
+    },
+    {
+      "semantic": "nav.bookmarks",
+      "kind": "linear",
+      "asset": "bookmark",
+      "tier": "sm",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_bookmark_sm.xml",
+      "sha256": "4ddc5c6c4b12a0ebe6a25bcd368e5dcf3a6aa61c4ddc71fdd50c138c7e7f5487"
+    },
+    {
+      "semantic": "action.expand",
+      "kind": "linear",
+      "asset": "chevron-down",
+      "tier": "sm",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_chevron_down_sm.xml",
+      "sha256": "2ad59db11ba87f7463a24160744a19e43b0e954c3239baea9452e7dbfe0d6b16"
+    },
+    {
+      "semantic": "action.collapse",
+      "kind": "linear",
+      "asset": "chevron-up",
+      "tier": "sm",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_chevron_up_sm.xml",
+      "sha256": "f9e1e3e6e559f9e2a57a61996762c681715377950ed75edd468437ea1dfc99f0"
+    },
+    {
+      "semantic": "status.success",
+      "kind": "linear",
+      "asset": "circle-check",
+      "tier": "sm",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_circle_check_sm.xml",
+      "sha256": "78b4ec6931ac544ac5a6e5ac72cd4cc5dd4b1c1a2a64c840943c41e9efb3746c"
+    },
+    {
+      "semantic": "status.error",
+      "kind": "linear",
+      "asset": "circle-x",
+      "tier": "sm",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_circle_x_sm.xml",
+      "sha256": "19d4c8b742782a297f3711320697526501c2c58efdd163836f679c8fee20898c"
+    },
+    {
+      "semantic": "action.copy",
+      "kind": "linear",
+      "asset": "copy",
+      "tier": "sm",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_copy_sm.xml",
+      "sha256": "0db96fc5dce40726e0116ed81cd8541c4c463dcbcedca17a58824046c1207dd0"
+    },
+    {
+      "semantic": "action.download",
+      "kind": "linear",
+      "asset": "download",
+      "tier": "sm",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_download_sm.xml",
+      "sha256": "01dc687df281b54d2d200a98aebbe92cd4dddc094d76347d78e1a5c8d662d2ca"
+    },
+    {
+      "semantic": "action.more",
+      "kind": "linear",
+      "asset": "ellipsis",
+      "tier": "sm",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_ellipsis_sm.xml",
+      "sha256": "1ace3d0c84faef470a344bf33bb48333bcce95cfaa3147908e124e7d7463bde8"
+    },
+    {
+      "semantic": "toggle.favorite",
+      "kind": "filled",
+      "asset": "heart-filled",
+      "tier": "sm",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_heart_filled_sm.xml",
+      "sha256": "96265dfe7e6abaa62e2a4a63b7896e3f01759e8349c5ebba4b0e0250ee8921f3"
+    },
+    {
+      "semantic": "toggle.favorite",
+      "kind": "linear",
+      "asset": "heart",
+      "tier": "sm",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_heart_sm.xml",
+      "sha256": "d92dc63b6036781524f9e97ea1dfbf1e0c2050b459f8713e04f8207e317b956b"
+    },
+    {
+      "semantic": "nav.home",
+      "kind": "linear",
+      "asset": "house",
+      "tier": "sm",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_house_sm.xml",
+      "sha256": "0f1c794996f15a6e1a14b979a2e343dff2f5cc9fc6acde935d545f8f4c93c111"
+    },
+    {
+      "semantic": "status.info",
+      "kind": "linear",
+      "asset": "info",
+      "tier": "sm",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_info_sm.xml",
+      "sha256": "e95e2feca0ed6bba757c1c2e1fe0f3d8cc22b7c6959d77e6018030ee3cf19254"
+    },
+    {
+      "semantic": "nav.menu",
+      "kind": "linear",
+      "asset": "menu",
+      "tier": "sm",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_menu_sm.xml",
+      "sha256": "d0485210cf724835664805649d21e8ac781c40fa1153cf7e96094d4456c919e5"
+    },
+    {
+      "semantic": "action.edit",
+      "kind": "linear",
+      "asset": "pencil",
+      "tier": "sm",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_pencil_sm.xml",
+      "sha256": "e5c2509b244acbff93c76cafebe8188fbf06bb38a1e1c7d8beaa9fbcc93e94c1"
+    },
+    {
+      "semantic": "action.create",
+      "kind": "linear",
+      "asset": "plus",
+      "tier": "sm",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_plus_sm.xml",
+      "sha256": "dd971161f1c1ec36a9f44607ff073183871a576586e3667fbe4d4560602b4284"
+    },
+    {
+      "semantic": "action.refresh",
+      "kind": "linear",
+      "asset": "refresh-cw",
+      "tier": "sm",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_refresh_cw_sm.xml",
+      "sha256": "784bc115aec325138630e0d475507b3b9a2abfd771a50733b1084f10097fedf0"
+    },
+    {
+      "semantic": "action.search",
+      "kind": "linear",
+      "asset": "search",
+      "tier": "sm",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_search_sm.xml",
+      "sha256": "debd65a8128be6088b22c997a65ac6b3e09302e0f8fc1ad2f80d58521ec4c3cc"
+    },
+    {
+      "semantic": "action.settings",
+      "kind": "linear",
+      "asset": "settings",
+      "tier": "sm",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_settings_sm.xml",
+      "sha256": "b27b49ba4e9624350f310597212eec103a5e0fe2c3ae4e7773b534994b9b01c3"
+    },
+    {
+      "semantic": "action.share",
+      "kind": "linear",
+      "asset": "share-2",
+      "tier": "sm",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_share_2_sm.xml",
+      "sha256": "b0d0f762c19e40decf8f8c31f5a0fafc31d686364f8f7f9479ef882816dea843"
+    },
+    {
+      "semantic": "action.delete",
+      "kind": "linear",
+      "asset": "trash",
+      "tier": "sm",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_trash_sm.xml",
+      "sha256": "5aca15b2510da61bb17e51beaf367cbdccb2b2a38f6da5218e58f9db7b466283"
+    },
+    {
+      "semantic": "status.warning",
+      "kind": "linear",
+      "asset": "triangle-exclamation-point",
+      "tier": "sm",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_triangle_exclamation_point_sm.xml",
+      "sha256": "6453b2149b7c9be5f40183f125ca5abd2a18d852aba330f7760b37bc4e2f40e9"
+    },
+    {
+      "semantic": "nav.profile",
+      "kind": "linear",
+      "asset": "user",
+      "tier": "sm",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_user_sm.xml",
+      "sha256": "e606af1851e67fc572abb93127ecb416107fa8391c758f2e4bf2b2ac708ac77e"
+    },
+    {
+      "semantic": "action.close",
+      "kind": "linear",
+      "asset": "x",
+      "tier": "sm",
+      "rtl": "none",
+      "path": "android/res/drawable/d0_x_sm.xml",
+      "sha256": "44550c5dc768bebcb7ca8202f07d246930748f0798c248ecce486bb34fe5c8f5"
+    }
+  ]
+}

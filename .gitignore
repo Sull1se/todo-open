@@ -1,0 +1,50 @@
+# Android and IDE state
+.gradle/
+.kotlin/
+.idea/
+*.iml
+local.properties
+build/
+.cxx/
+captures/
+dist/
+*.apk
+*.aab
+*.apks
+*.hprof
+
+# Local credentials and signing material
+.env
+.env.*
+.signing/
+*.keystore
+*.jks
+*.pem
+*.p12
+key.txt
+keystore.properties
+signing.properties
+
+# Local web and test artifacts
+/.verify/
+node_modules/
+coverage/
+*.log
+.DS_Store
+Thumbs.db
+
+# The clients use system fonts only.
+*.ttf
+*.otf
+*.ttc
+*.otc
+*.woff
+*.woff2
+*.eot
+
+# Optional service state
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+cloud-template/data/
